@@ -10,6 +10,7 @@ Small apps for [nosrc.io](https://nosrc.io). Each folder has a `SPEC.md`, a `han
 | [url-shortener](url-shortener) | Redirects, admin token |
 | [standup-reminder](standup-reminder) | Secrets, Slack webhook |
 | [email-validator](email-validator) | Public API, rate limiting |
+| [mcp-dice](mcp-dice) | An MCP server with one tool |
 
 ## Deploy
 Ask an agent connected to the nosrc MCP server (`https://mcp.nosrc.io`) to deploy a folder's `SPEC.md` and `handler.js`, then follow that folder's README. Never paste secrets into chat.
