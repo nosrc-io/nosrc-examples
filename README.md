@@ -15,6 +15,6 @@ Small apps for [nosrc.io](https://nosrc.io). Each folder has a `SPEC.md`, a `han
 Ask an agent connected to the nosrc MCP server (`https://mcp.nosrc.io`) to deploy a folder's `SPEC.md` and `handler.js`, then follow that folder's README. Never paste secrets into chat.
 
 ## Good to know
-nosrc removes the `Authorization` and `Cookie` headers before your handler sees a request, so these examples use custom headers such as `X-Admin-Token`.
+Before your handler sees a request, nosrc removes the `Cookie` header, and removes `Authorization` when it carries a nosrc token (such as an `nsk_` key) or is not a `Bearer` token. Other bearer tokens are passed through. These examples use custom headers such as `X-Admin-Token`.
 
 Passing verification proves only the cases in `SPEC.md`.
